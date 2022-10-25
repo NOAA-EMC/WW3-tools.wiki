@@ -65,3 +65,5 @@ https://ftpprd.ncep.noaa.gov/data/nccf/com/gens/prod \
 &emsp; This final directory contains practical examples of visualization codes developed to evaluate and compare ww3 simulations. The wave panes included gathers many tools described above and can be used as a suggestion of visualization and model evaluation. The directory is under constant development, including small practical examples of ww3 simulations and validations.
 
 ![Screenshot](https://github.com/ricampos/WW3-tools/blob/documentation/docs/Poster_Campos_etal_2022.pdf)
+
+xfun::embed_file("https://github.com/ricampos/WW3-tools/blob/documentation/docs/Poster_Campos_etal_2022.pdf")
