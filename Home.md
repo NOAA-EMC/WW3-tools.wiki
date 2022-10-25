@@ -66,4 +66,3 @@ https://ftpprd.ncep.noaa.gov/data/nccf/com/gens/prod \
 
 ![Screenshot](https://github.com/ricampos/WW3-tools/blob/documentation/docs/Poster_Campos_etal_2022.pdf)
 
-xfun::embed_file("https://github.com/ricampos/WW3-tools/blob/documentation/docs/Poster_Campos_etal_2022.pdf")
